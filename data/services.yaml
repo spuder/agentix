@@ -1,0 +1,82 @@
+# Each service appears as a card in the "Services" section of the home page.
+# icon: one of the keys defined in layouts/_partials/icon.html
+- title: Ansible Automation
+  icon: ansible
+  summary: Turn manual runbooks into tested, repeatable automation that your team can own.
+  points:
+    - Ansible Automation Platform & AWX
+    - Playbook, role and collection development
+    - Event-Driven Ansible and self-healing workflows
+    - CI/CD pipelines for infrastructure as code
+
+- title: Red Hat Enterprise Linux
+  icon: redhat
+  summary: Standardized, hardened and supportable RHEL estates from build to patch.
+  points:
+    - Golden image and Satellite lifecycle management
+    - Identity Management (IdM) and access control
+    - CIS / STIG security hardening
+    - Fleet patching and compliance reporting
+
+- title: Red Hat OpenShift
+  icon: openshift
+  summary: Production-grade OpenShift clusters designed, installed and operated with day-2 in mind.
+  points:
+    - IPI / UPI / Agent-based installs, connected or air-gapped
+    - Upgrades, GitOps (Argo CD) and cluster fleet management
+    - OpenShift Data Foundation and storage integration
+    - OpenShift Virtualization and VM migration
+
+- title: Kubernetes
+  icon: kubernetes
+  summary: Cloud-native platforms that developers love and operators can trust.
+  points:
+    - Upstream, EKS, AKS and GKE platform builds
+    - Helm, Operators and platform engineering
+    - Observability, policy and multi-tenancy
+    - Workload modernization and containerization
+
+- title: Rancher & SUSE
+  icon: rancher
+  summary: Centralized multi-cluster management across the data center, cloud and edge.
+  points:
+    - Rancher Manager, RKE2 and K3s deployments
+    - Harvester hyperconverged infrastructure
+    - Fleet-based GitOps at scale
+    - Edge and remote-site cluster rollouts
+
+- title: Virtualization & Hypervisors
+  icon: hypervisor
+  summary: Modern hypervisor platforms and low-risk migrations away from legacy virtualization.
+  points:
+    - Nutanix AHV and Prism design and deployment
+    - OpenShift Virtualization (KubeVirt)
+    - Rancher Harvester
+    - VMware exit planning and workload migration
+
+- title: Bare Metal Provisioning
+  icon: baremetal
+  summary: Zero-touch server provisioning, from power-on to production in minutes.
+  points:
+    - PXE / iPXE and Redfish-driven automation
+    - Foreman, Satellite, Metal3 and Ironic
+    - Firmware, BIOS and RAID configuration as code
+    - Hardware inventory and lifecycle tracking
+
+- title: Data Center Deployments
+  icon: datacenter
+  summary: End-to-end design and build-out of on-premises and hybrid data centers.
+  points:
+    - Compute, network and storage architecture
+    - Rack-and-stack planning and cut-over runbooks
+    - Air-gapped and disconnected environments
+    - Hybrid cloud connectivity
+
+- title: AI & Agentic Operations
+  icon: ai
+  summary: Put AI to work on your infrastructure, safely and with a human in the loop.
+  points:
+    - AI agents that run, verify and report on automation
+    - GPU platforms with OpenShift AI and Kubernetes
+    - "AIOps: intelligent alerting and remediation"
+    - LLM-assisted Ansible and IaC development
