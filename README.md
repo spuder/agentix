@@ -2,6 +2,8 @@
 
 Landing site for Agentix LLC, built with [Hugo](https://gohugo.io) and deployed to GitHub Pages.
 
+**Live site:** https://spuder.github.io/agentix
+
 ## Local development
 
 ```sh
