@@ -6,6 +6,9 @@
         <span>Agentix<em>LLC</em></span>
       </a>
       <p class="muted">{{ site.Params.tagline }}.</p>
+      {{ with site.Params.email }}
+      <p class="footer-email muted"><a href="mailto:{{ . }}">{{ . }}</a></p>
+      {{ end }}
     </div>
     <nav class="footer-nav">
       <a href="#services">Services</a>

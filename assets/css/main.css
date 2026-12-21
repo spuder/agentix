@@ -130,6 +130,9 @@ p { margin: 0 0 1em; }
 .site-footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 56px 0 32px; }
 .footer-inner { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
 .site-footer .brand { color: var(--ink); margin-bottom: .6rem; }
+.footer-email { margin: 0; font-size: .95rem; }
+.footer-email a { color: var(--ink-2); transition: color .2s; }
+.footer-email a:hover { color: var(--blue); }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-weight: 500; color: var(--ink-2); }
 .footer-nav a:hover { color: var(--blue); }
 .footer-legal { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: .85rem; }
