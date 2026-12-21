@@ -1,4 +1,4 @@
-baseURL = "https://spuder.github.io/agentix/"
+baseURL = "https://agentixai.dev/"
 locale = "en-US"
 title = "Agentix LLC"
 disableKinds = ["taxonomy", "term", "section", "RSS"]
