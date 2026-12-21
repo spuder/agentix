@@ -101,6 +101,9 @@
       <div class="cta-glow" aria-hidden="true"></div>
       <h2>Ready to automate your infrastructure?</h2>
       <p class="lead">Tell us about your environment and we'll come back with a practical plan and next steps.</p>
+      {{ with site.Params.email }}
+      <a class="btn" href="mailto:{{ . }}">{{ . }} {{ partial "icon.html" "arrow" }}</a>
+      {{ end }}
     </div>
   </div>
 </section>
