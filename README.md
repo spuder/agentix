@@ -2,13 +2,13 @@
 
 Landing site for Agentix LLC, built with [Hugo](https://gohugo.io) and deployed to GitHub Pages.
 
-**Live site:** https://spuder.github.io/agentix
+**Live site:** https://agentixai.dev/
 
 ## Local development
 
 ```sh
 brew install hugo
-hugo server        # http://localhost:1313/agentix/
+hugo server        # http://localhost:1313/
 ```
 
 ## Editing content
@@ -28,5 +28,5 @@ Service icons are defined in `layouts/_partials/icon.html`.
 Every push to `main` builds and deploys via `.github/workflows/hugo.yml`.
 One-time setup: in the GitHub repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
 
-The base URL is set automatically by the workflow, so a custom domain also works: add it under Settings → Pages
-(and optionally a `static/CNAME` file containing the domain).
+The site is published at the custom domain in `hugo.toml` (`baseURL`) and `static/CNAME` (`agentixai.dev`).
+Configure the same domain under **Settings → Pages** (DNS + HTTPS are already in place).
