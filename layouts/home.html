@@ -1,96 +1,88 @@
 {{ define "main" }}
 <section class="hero">
-  <div class="container hero-inner">
-    <div>
-      <h1>Enterprise infrastructure, automated and built to last</h1>
-      <p class="lead">Agentix designs, automates and supports the platforms your business runs on, from the data center floor to OpenShift and Kubernetes.</p>
-      <div class="hero-actions">
-        <a class="btn btn-light" href="#contact">Contact us</a>
-        <a class="text-link" href="#services">View services</a>
-      </div>
+  <div class="hero-copy">
+    <h1>IT infrastructure your business can depend on</h1>
+    <p class="lead">Agentix helps companies modernize aging systems, automate routine IT work and reduce operational risk. Senior engineers do the work and train your team to run it.</p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#contact">Contact us</a>
+      <a class="text-link" href="#why">See if we're a good fit</a>
     </div>
-    <nav class="diagram" aria-label="Services by layer of the stack">
-      <a class="d-top" href="#automation"><b>AI-assisted operations</b><span>Engineer-approved agents and alerting</span></a>
-      <div class="d-layers">
-        <a href="#platforms"><b>Container platforms</b><span>OpenShift, Kubernetes, Rancher</span></a>
-        <a href="#platforms"><b>Operating system</b><span>Red Hat Enterprise Linux</span></a>
-        <a href="#infrastructure"><b>Virtualization</b><span>Nutanix AHV, KubeVirt, Harvester</span></a>
-        <a href="#infrastructure"><b>Bare metal</b><span>Redfish, PXE, Metal3</span></a>
-        <a href="#infrastructure"><b>Data center</b><span>Compute, network, storage</span></a>
-      </div>
-      <a class="d-rail" href="#automation"><span><b>Ansible</b> automation</span></a>
-      <a class="d-rail" href="#secrets-artifacts"><span><b>Vault</b> secrets</span></a>
-      <a class="d-rail" href="#secrets-artifacts"><span><b>Artifactory</b> packages</span></a>
-    </nav>
+  </div>
+  <div class="hero-photo">
+    {{ partial "photo.html" (dict "src" "images/whiteboard.jpg" "alt" "A man drawing on a whiteboard while explaining an idea" "sizes" "(max-width: 1024px) 100vw, 50vw" "eager" true) }}
+  </div>
+</section>
+
+<section id="why" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Why we're a good fit for your business</h2>
+    </div>
+    <dl class="reasons">
+      <div><dt>You work with senior engineers</dt><dd>The people who plan your project have built and run these systems in production, and they do the work themselves.</dd></div>
+      <div><dt>Your team stays in control</dt><dd>We document everything and train your staff, so you aren't dependent on us once the project ends.</dd></div>
+      <div><dt>Advice comes before products</dt><dd>We recommend what suits your business and budget, not a particular vendor.</dd></div>
+      <div><dt>Security and audits are planned for</dt><dd>We work in regulated and restricted environments, and deliver the documentation your auditors ask for.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container split">
+    {{ partial "photo.html" (dict "src" "images/planning-meeting.jpg" "alt" "Two women reviewing printed reports beside a laptop in a meeting room" "sizes" "(max-width: 1024px) 100vw, 560px") }}
+    <div>
+      <h2>When companies need us</h2>
+      <ul class="needs">
+        <li>Routine changes take days, or only one person knows how to make them.</li>
+        <li>A key platform is out of date, or its licensing costs have climbed.</li>
+        <li>An audit or security review found gaps you need to close.</li>
+        <li>Your team is capable but stretched, and a major project can't wait.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <section id="services" class="section">
   <div class="container">
     <div class="section-head">
-      <h2>Services</h2>
-      <p class="lead">Hands-on engineering across the full infrastructure stack. We build it, automate it and hand it over in a form your team can run.</p>
+      <h2>What we do</h2>
     </div>
-    {{ range hugo.Data.services }}
-    <section class="practice" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
-      <div class="practice-head">
-        <h3 id="{{ .id }}-title">{{ .title }}</h3>
-        <p>{{ .description }}</p>
-      </div>
-      <div class="practice-list">
-        {{ range .services }}
-        <article class="service">
-          <h4>{{ .title }}</h4>
-          <p>{{ .summary }}</p>
-          <ul>
-            {{ range .points }}<li>{{ . }}</li>{{ end }}
-          </ul>
-        </article>
-        {{ end }}
-      </div>
-    </section>
-    {{ end }}
+    <div class="services">
+      {{ range hugo.Data.services }}
+      <article class="service">
+        <h3>{{ .title }}</h3>
+        <p>{{ .summary }}</p>
+        <p class="tools">{{ .tools }}</p>
+      </article>
+      {{ end }}
+    </div>
   </div>
 </section>
 
 <section id="approach" class="section section-soft">
-  <div class="container">
-    <div class="section-head">
-      <h2>How an engagement works</h2>
-    </div>
-    <ol class="steps">
-      {{ range slice
-        (dict "t" "Assess" "d" "We map your current environment, pain points and goals, then deliver a prioritized roadmap.")
-        (dict "t" "Design" "d" "Reference architectures for compute, network, storage and platform, built for security and scale.")
-        (dict "t" "Automate" "d" "Everything as code: Ansible and GitOps provision, configure and validate the stack.")
-        (dict "t" "Enable" "d" "Documentation, runbooks and hands-on training so your team owns the platform from day two.")
-      }}
-      <li><h3>{{ .t }}</h3><p>{{ .d }}</p></li>
-      {{ end }}
-    </ol>
-  </div>
-</section>
-
-<section id="why" class="section">
-  <div class="container why">
+  <div class="container split split-reverse">
     <div>
-      <h2>Work directly with senior engineers</h2>
-      <p class="lead">You work with practitioners who have built and run these platforms in production. AI tools speed up delivery, and engineers stay in control of every change.</p>
+      <h2>How we work with you</h2>
+      <ol class="steps">
+        {{ range slice
+          (dict "t" "Assess" "d" "We learn how your business runs today and agree on priorities.")
+          (dict "t" "Design" "d" "You get a clear plan covering scope, risks and trade-offs.")
+          (dict "t" "Build" "d" "We put the plan in place, testing each change before it reaches your users.")
+          (dict "t" "Hand over" "d" "Your team gets documentation and hands-on training.")
+        }}
+        <li><h3>{{ .t }}</h3><p>{{ .d }}</p></li>
+        {{ end }}
+      </ol>
     </div>
-    <dl class="why-list">
-      <div><dt>Automation first</dt><dd>Every deliverable is versioned, tested and repeatable.</dd></div>
-      <div><dt>Vendor fluent</dt><dd>Red Hat, SUSE, Nutanix, HashiCorp, JFrog and upstream Kubernetes. We recommend what fits, not what we resell.</dd></div>
-      <div><dt>Human review</dt><dd>AI agents propose and execute. Engineers review and approve.</dd></div>
-      <div><dt>Ready for regulated environments</dt><dd>Air-gapped installs, STIG and CIS hardening, and audit-ready documentation.</dd></div>
-    </dl>
+    {{ partial "photo.html" (dict "src" "images/laptops.jpg" "alt" "Three colleagues working side by side on laptops" "sizes" "(max-width: 1024px) 100vw, 560px") }}
   </div>
 </section>
 
 <section id="contact" class="contact">
   <div class="container contact-inner">
     <div>
-      <h2>Discuss your environment</h2>
-      <p class="lead">Tell us what you run today and what needs to change. We'll reply with a practical plan and next steps.</p>
+      <h2>Tell us what you need to fix or improve</h2>
+      <p class="lead">We'll reply with practical next steps, and tell you if we're not the right fit.</p>
     </div>
     {{ with site.Params.email }}<a class="btn btn-light" href="mailto:{{ . }}">{{ . }}</a>{{ end }}
   </div>

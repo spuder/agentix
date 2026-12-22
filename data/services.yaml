@@ -1,113 +1,17 @@
 # Practice areas shown in the "Services" section of the home page.
-# id: anchor used by the stack diagram links in layouts/home.html
-- id: automation
-  title: Automation
-  description: Replace manual procedures with tested code that your team can own.
-  services:
-    - title: Ansible Automation
-      summary: Turn manual runbooks into tested, repeatable automation that your team can own.
-      points:
-        - Ansible Automation Platform & AWX
-        - Playbook, role and collection development
-        - Event-Driven Ansible and self-healing workflows
-        - CI/CD pipelines for infrastructure as code
+# Keep summaries in plain language. Product names belong in "tools".
+- title: Automation
+  summary: Turn slow, manual IT work into tested, repeatable processes. AI tools help speed up the work, and an engineer approves every change.
+  tools: Ansible and OpenShift automation
 
-    - title: OpenShift Automation
-      summary: Clusters that are installed, configured and maintained from code instead of by hand.
-      points:
-        - Repeatable install and upgrade pipelines
-        - Cluster configuration as code with Ansible and GitOps
-        - Operator lifecycle and day-2 task automation
-        - Self-service project, quota and RBAC onboarding
+- title: Application platforms
+  summary: Give your developers a dependable place to run software, on premises or in the cloud.
+  tools: Red Hat, OpenShift, Kubernetes and Rancher
 
-    - title: AI & Agentic Operations
-      summary: Put AI to work on your infrastructure, safely and with a human in the loop.
-      points:
-        - AI agents that run, verify and report on automation
-        - GPU platforms with OpenShift AI and Kubernetes
-        - "AIOps: intelligent alerting and remediation"
-        - LLM-assisted Ansible and IaC development
+- title: Security and software supply
+  summary: Keep passwords and keys out of code and email, and control which software reaches your systems.
+  tools: HashiCorp Vault and JFrog Artifactory
 
-- id: platforms
-  title: Platforms
-  description: Linux and container platforms, designed with long-term operation in mind.
-  services:
-    - title: Red Hat Enterprise Linux
-      summary: Standardized, hardened and supportable RHEL estates from build to patch.
-      points:
-        - Golden image and Satellite lifecycle management
-        - Identity Management (IdM) and access control
-        - CIS / STIG security hardening
-        - Fleet patching and compliance reporting
-
-    - title: Red Hat OpenShift
-      summary: Production-grade OpenShift clusters designed, installed and operated with day-2 in mind.
-      points:
-        - IPI / UPI / Agent-based installs, connected or air-gapped
-        - Upgrades, GitOps (Argo CD) and cluster fleet management
-        - OpenShift Data Foundation and storage integration
-        - OpenShift Virtualization and VM migration
-
-    - title: Kubernetes
-      summary: Cloud-native platforms that developers love and operators can trust.
-      points:
-        - Upstream, EKS, AKS and GKE platform builds
-        - Helm, Operators and platform engineering
-        - Observability, policy and multi-tenancy
-        - Workload modernization and containerization
-
-    - title: Rancher & SUSE
-      summary: Centralized multi-cluster management across the data center, cloud and edge.
-      points:
-        - Rancher Manager, RKE2 and K3s deployments
-        - Harvester hyperconverged infrastructure
-        - Fleet-based GitOps at scale
-        - Edge and remote-site cluster rollouts
-
-- id: secrets-artifacts
-  title: Secrets and artifacts
-  description: Control over what your systems trust and what they run.
-  services:
-    - title: HashiCorp Vault
-      summary: Central secrets management that removes passwords and keys from code, tickets and shared drives.
-      points:
-        - Highly available deployment, upgrades and backup
-        - Short-lived credentials for databases and cloud accounts
-        - Integration with Ansible, OpenShift and Kubernetes
-        - Certificate issuance and rotation (PKI)
-
-    - title: JFrog Artifactory
-      summary: One controlled source for the packages, images and builds your teams depend on.
-      points:
-        - Repository design for containers, Helm, RPM and language packages
-        - Remote caching for restricted and disconnected networks
-        - CI/CD integration and build promotion
-        - Access control, retention and cleanup policies
-
-- id: infrastructure
-  title: Infrastructure
-  description: The physical and virtual foundation, on premises or hybrid.
-  services:
-    - title: Virtualization & Hypervisors
-      summary: Modern hypervisor platforms and low-risk migrations away from legacy virtualization.
-      points:
-        - Nutanix AHV and Prism design and deployment
-        - OpenShift Virtualization (KubeVirt)
-        - Rancher Harvester
-        - VMware exit planning and workload migration
-
-    - title: Bare Metal Provisioning
-      summary: Zero-touch server provisioning, from power-on to production in minutes.
-      points:
-        - PXE / iPXE and Redfish-driven automation
-        - Foreman, Satellite, Metal3 and Ironic
-        - Firmware, BIOS and RAID configuration as code
-        - Hardware inventory and lifecycle tracking
-
-    - title: Data Center Deployments
-      summary: End-to-end design and build-out of on-premises and hybrid data centers.
-      points:
-        - Compute, network and storage architecture
-        - Rack-and-stack planning and cut-over runbooks
-        - Air-gapped and disconnected environments
-        - Hybrid cloud connectivity
+- title: Data center and virtualization
+  summary: Plan new capacity, replace aging systems or move off a virtualization platform that no longer fits.
+  tools: Nutanix, OpenShift Virtualization and bare metal

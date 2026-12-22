@@ -16,12 +16,23 @@ hugo server        # http://localhost:1313/
 | What                         | Where                                   |
 | ---------------------------- | --------------------------------------- |
 | Services by practice area    | `data/services.yaml`                    |
-| Hero, stack diagram, approach, why, contact | `layouts/home.html`                     |
+| Page sections and copy       | `layouts/home.html`                     |
+| Photos                       | `assets/images/`                        |
 | Tagline, SEO                 | `hugo.toml` → `[params]`                |
 | Styles / colors              | `assets/css/main.css` (`:root` tokens)  |
 | Logo / favicon               | `static/images/`                        |
 
-Each practice area in `data/services.yaml` has an `id` that the stack diagram in `layouts/home.html` links to.
+Photos are resized and converted to WebP at build time by `layouts/_partials/photo.html`.
+
+### Photo sources
+
+Stock photos from [Burst](https://www.shopify.com/stock-photos), under the [Burst license](https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved) (free commercial use, attribution not required). The people shown are not Agentix staff.
+
+| File                   | Source                                                                     |
+| ---------------------- | -------------------------------------------------------------------------- |
+| `whiteboard.jpg`       | https://www.shopify.com/stock-photos/photos/man-writes-on-whiteboard       |
+| `planning-meeting.jpg` | https://www.shopify.com/stock-photos/photos/women-go-over-reports          |
+| `laptops.jpg`          | https://www.shopify.com/stock-photos/photos/busy-tech-staff-on-laptops     |
 
 ## Deployment
 
