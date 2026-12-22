@@ -15,13 +15,13 @@ hugo server        # http://localhost:1313/
 
 | What                         | Where                                   |
 | ---------------------------- | --------------------------------------- |
-| Services (cards)             | `data/services.yaml`                    |
-| Hero, approach, why, CTA     | `layouts/home.html`                     |
+| Services by practice area    | `data/services.yaml`                    |
+| Hero, stack diagram, approach, why, contact | `layouts/home.html`                     |
 | Tagline, SEO                 | `hugo.toml` → `[params]`                |
 | Styles / colors              | `assets/css/main.css` (`:root` tokens)  |
 | Logo / favicon               | `static/images/`                        |
 
-Service icons are defined in `layouts/_partials/icon.html`.
+Each practice area in `data/services.yaml` has an `id` that the stack diagram in `layouts/home.html` links to.
 
 ## Deployment
 

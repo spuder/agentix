@@ -4,8 +4,8 @@ title = "Agentix LLC"
 disableKinds = ["taxonomy", "term", "section", "RSS"]
 
 [params]
-  tagline = "AI-driven infrastructure automation"
-  description = "Agentix LLC is an AI and infrastructure consulting firm specializing in Ansible automation, Red Hat, OpenShift, Kubernetes, bare metal provisioning, data center deployments and virtualization."
+  tagline = "Enterprise infrastructure and automation consulting"
+  description = "Agentix LLC is an infrastructure consulting firm specializing in Ansible and OpenShift automation, Red Hat Enterprise Linux, Kubernetes, HashiCorp Vault, JFrog Artifactory, virtualization, bare metal provisioning and data center deployments."
   email = "contact@agentixai.dev"
 
 [markup.goldmark.renderer]
