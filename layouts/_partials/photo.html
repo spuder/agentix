@@ -1,6 +1,6 @@
-{{- /* Usage: partial "photo.html" (dict "src" "images/x.jpg" "alt" "..." "sizes" "50vw" "eager" true) */ -}}
+{{- /* Usage: partial "photo.html" (dict "src" "images/x.jpg" "alt" "..." "sizes" "50vw" "eager" true)
+     Photos are never enlarged beyond their original width. */ -}}
 {{- $img := resources.Get .src -}}
-{{- $s := $img.Process "resize 800x webp q78" -}}
 {{- $w := math.Min 1600 $img.Width | int -}}
 {{- $l := $img.Process (printf "resize %dx webp q78" $w) -}}
-<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 800w, {{ $l.RelPermalink }} {{ $w }}w" sizes="{{ .sizes }}" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+<img src="{{ $l.RelPermalink }}"{{ if gt $w 800 }}{{ $s := $img.Process "resize 800x webp q78" }} srcset="{{ $s.RelPermalink }} 800w, {{ $l.RelPermalink }} {{ $w }}w" sizes="{{ .sizes }}"{{ end }} width="{{ $l.Width }}" height="{{ $l.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>

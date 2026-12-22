@@ -30,7 +30,7 @@ Unless noted below, stock photos are from [Burst](https://www.shopify.com/stock-
 
 | File                   | Source                                                                     |
 | ---------------------- | -------------------------------------------------------------------------- |
-| `whiteboard.jpg`       | https://www.shopify.com/stock-photos/photos/man-writes-on-whiteboard       |
+| `whiteboard.jpg`       | Supplied by the site owner (500px wide). Not from Burst; record its source and license here. |
 | `planning-meeting.jpg` | https://www.shopify.com/stock-photos/photos/women-go-over-reports          |
 | `client-meeting.jpg`   | Supplied by the site owner. Not from Burst; record its source and license here. |
 
